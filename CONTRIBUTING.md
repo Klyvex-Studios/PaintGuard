@@ -2,6 +2,8 @@
 
 Thank you for your interest in contributing to **PaintGuard Enterprise Cyber Security & Vaccine Suite**!
 
+By contributing original code, confirm you have the rights to submit it under the project's [MPL-2.0 license](LICENSE). Keep existing third-party notices and clearly identify any contributed material governed by other terms.
+
 ## Development & Code Style Guidelines
 
 1. **PowerShell Module Standard**:

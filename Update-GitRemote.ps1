@@ -1,9 +1,9 @@
 # ==============================================================================
 # Script: Update-GitRemote.ps1
-# Purpose: Link workspace git remote to https://github.com/MAVIS-creator/PaintGuard.git
+# Purpose: Link workspace git remote to https://github.com/Klyvex-Studios/PaintGuard.git
 # ==============================================================================
 
-$TargetRepo = "https://github.com/MAVIS-creator/PaintGuard.git"
+$TargetRepo = "https://github.com/Klyvex-Studios/PaintGuard.git"
 Write-Host "================================================================================" -ForegroundColor Cyan
 Write-Host "          VAULTGUARD 360 - GIT REMOTE CONFIGURATION                             " -ForegroundColor Green
 Write-Host "================================================================================" -ForegroundColor Cyan

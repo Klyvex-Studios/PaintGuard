@@ -56,6 +56,9 @@ jobs:
             ## VaultGuard 360
             Klyvex Studios Windows malware defense and recovery suite.
 
+            Original covered source is licensed under MPL-2.0. See LICENSE and NOTICE.md.
+            Corresponding source revision: https://github.com/${{ github.repository }}/tree/${{ github.sha }}
+
             This build includes the native WPF application, in-process PowerShell detection engine,
             baseline recovery vault, quarantine controls, removable-media protection, and installer.
           draft: false
@@ -64,5 +67,7 @@ jobs:
             VaultGuard360_Setup.exe
             VaultGuard360.exe
             icon.ico
+            LICENSE
+            NOTICE.md
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

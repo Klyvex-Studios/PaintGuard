@@ -42,6 +42,11 @@
     <EmbeddedResource Include="VaultGuard 360 UI.html" />
   </ItemGroup>
 
+  <!-- License and attribution notices accompany the executable and installer payload. -->
+  <ItemGroup>
+    <None Update="LICENSE;NOTICE.md" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
+  </ItemGroup>
+
   <!-- System Management Automation for In-Memory PowerShell Runspace Engine -->
   <ItemGroup>
     <PackageReference Include="System.Management.Automation" Version="7.4.5" />
