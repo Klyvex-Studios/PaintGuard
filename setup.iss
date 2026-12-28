@@ -7,7 +7,7 @@
 #define MyAppName "VaultGuard 360"
 #define MyAppVersion "1.0.0"
 #define MyAppPublisher "Klyvex Studios"
-#define MyAppURL "https://github.com/MAVIS-creator/PaintGuard"
+#define MyAppURL "https://github.com/Klyvex-Studios/PaintGuard"
 #define MyAppExeName "VaultGuard360.exe"
 
 [Setup]

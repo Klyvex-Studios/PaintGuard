@@ -147,4 +147,4 @@ VaultGuard 360 is currently best described as a **specialized Windows malware-de
 
 ## License
 
-Created by **Klyvex Studios**. See [LICENSE](LICENSE), [SECURITY.md](SECURITY.md), and [CONTRIBUTING.md](CONTRIBUTING.md).
+Created by **Klyvex Studios**. The original source code we are authorized to license is available under the **Mozilla Public License 2.0 (MPL-2.0)**. See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md) for the exact terms, attribution, licensing history and source availability. Third-party material retains its respective terms. See [SECURITY.md](SECURITY.md) and [CONTRIBUTING.md](CONTRIBUTING.md) for reporting and contributions.
